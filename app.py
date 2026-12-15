@@ -34,7 +34,8 @@ for feature_name in features:
         feature_name,
         min_value=0.0,
         value=0.0,
-        format="%.4f"
+        step=0.00000001,
+        format="%.8f"
     )
 
 # Tombol prediksi
